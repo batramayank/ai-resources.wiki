@@ -1,1 +1,1 @@
-GAN - https://github.com/luisguiserrano/gans?tab=readme-ov-file
+GAN - https://github.com/luisguiserrano/gans?tab=readme-ov-file , https://www.youtube.com/watch?v=8L11aMN5KY8
