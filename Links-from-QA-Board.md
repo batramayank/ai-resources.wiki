@@ -1,7 +1,10 @@
-Week 1
+# Week 1
+
+## Links
 https://codebots.com/artificial-intelligence/6-technologies-behind-ai - Mentioned by Ameya Joshi as an informative article on different AI branches, although it is noted that the article is more than 5 years old and does not cover Gen AI specifically.
 
-Danny's notes
+## # Danny's notes
+
 On Performance Metrics in AI (In response to a discussion on the difference between performance metrics and sensible improvement targets):
 
 Danny clarified that performance metrics relate more to model-based metrics such as accuracy, precision, recall, etc. This was to distinguish between the more general discussion about how these metrics differ from business improvement targets.
@@ -21,7 +24,9 @@ AI Project Costs and GPU Usage (Regarding concerns about the scalability of neur
 
 He discussed the considerations of using cloud compute versus self-hosted GPUs, highlighting that increased GPU sizes do not necessarily lead to linear cost increases. Instead, optimizing GPU compute could result in significant time savings, emphasizing the need for case-by-case evaluation in managing project costs and resources. This was to address concerns about managing scalability and cost-efficiency in AI projects.
 
-Week 2
+# Week 2
+
+## Links
 
 Danny Malter shared a link to an online LaTeX equation editor as a resource for typing algebraic characters:
 
@@ -30,7 +35,7 @@ William Crosbie provided a link to an article summarizing the top 10 machine lea
 
 Top 10 Machine Learning Algorithms For Beginners: Supervised, and More | Simplilearn (Not explicitly shown in the provided text, but referenced in the conversation)
 
-Danny's comments 
+## Danny's comments 
 
 Providing a Resource for Typing Algebraic Characters (In response to a request on how to type algebraic characters on a Mac):
 
