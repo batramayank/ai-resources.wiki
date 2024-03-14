@@ -114,13 +114,15 @@ Superminds Case Study: A paper presenting a case study on Superminds, facilitati
 
 ## Danny's comments
 
-Week 7 (GAN)
+# Week 7 (Marketplace Frontiers of AI Design/GAN)
+
+## Links 
 
 https://machinelearningmastery.com/what-are-generative-adversarial-networks-gans/ - Recommended by Danny Malter for a good source on GAN models as a whole.
 https://www.youtube.com/watch?v=AxrKVfjSBiA - Shared by Susanne Hänni for video paired & unpaired video generation.
 https://encord.com/blog/diffusion-models/
 
-Danny's Comments - 
+## Danny's Comments
 
 Similarities between GANs and Reinforcement Learning:
 
