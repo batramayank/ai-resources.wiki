@@ -1,4 +1,6 @@
-GAN - https://github.com/luisguiserrano/gans?tab=readme-ov-file , https://www.youtube.com/watch?v=8L11aMN5KY8
+GAN links- https://github.com/luisguiserrano/gans?tab=readme-ov-file , https://www.youtube.com/watch?v=8L11aMN5KY8
+
+Other links -
 
 [Deepfake Technology is Changing Fast: Use These Five Resources to Keep Up Links to an external site.](https://journalistsresource.org/politics-and-government/deepfake-technology-5-resources/) 
 
