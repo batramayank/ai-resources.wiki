@@ -1,6 +1,7 @@
 GAN - https://github.com/luisguiserrano/gans?tab=readme-ov-file , https://www.youtube.com/watch?v=8L11aMN5KY8
 
 [Deepfake Technology is Changing Fast: Use These Five Resources to Keep Up Links to an external site.](https://journalistsresource.org/politics-and-government/deepfake-technology-5-resources/) 
+
 [Automatic Video Creation From a Web PageLinks to an external site.](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/6667524898bbc0c98b78b5353f1e161450cabe00.pdf)
 [The Role of Artificial Intelligence in Achieving the Sustainable Development GoalsLinks to an external site.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6957485/#MOESM2)
 [Responsible AI Links to an external site.](https://www.microsoft.com/en-us/ai/responsible-ai?activetab=pivot1:primaryr6)
